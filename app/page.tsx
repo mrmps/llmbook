@@ -1,6 +1,8 @@
-"use client"
-
 import { BookshelfExample } from '@/components/BookshelfExample'
+
+export const metadata = {
+  alternates: { canonical: 'https://www.llmbook.co/' },
+}
 
 export default function Home() {
   return (
